@@ -120,38 +120,38 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11533-301@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20261206T120000
 DTEND;TZID=Europe/Zurich:20261206T133000
-SUMMARY:SHC Grenchen-Limpachtal U12 GF vs SHC Aegerten-Brügg U12
+SUMMARY:SHC Grenchen-Limpachtal U12 GF vs SHC Aegerten-Steckholz U12
 LOCATION:Wettswil\, Suisse
 DESCRIPTION:Ligue: Coupe U12\nDomicile: SHC Grenchen-Limpachtal U12 GF\nVis
- iteurs: SHC Aegerten-Brügg U12\nLieu du match: Wettswil\nDétails: https:
- //www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11533
+ iteurs: SHC Aegerten-Steckholz U12\nLieu du match: Wettswil\nDétails: htt
+ ps://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11533
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11533
 CATEGORIES:Streethockey\,Coupe U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11534-301@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20261206T133000
 DTEND;TZID=Europe/Zurich:20261206T150000
-SUMMARY:SHC Aegerten-Brügg U12 vs SHC Bonstetten-Wettswil U12
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Bonstetten-Wettswil U12
 LOCATION:Wettswil\, Suisse
-DESCRIPTION:Ligue: Coupe U12\nDomicile: SHC Aegerten-Brügg U12\nVisiteurs:
-  SHC Bonstetten-Wettswil U12\nLieu du match: Wettswil\nDétails: https://w
- ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11534
+DESCRIPTION:Ligue: Coupe U12\nDomicile: SHC Aegerten-Steckholz U12\nVisiteu
+ rs: SHC Bonstetten-Wettswil U12\nLieu du match: Wettswil\nDétails: https:
+ //www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11534
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11534
 CATEGORIES:Streethockey\,Coupe U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

@@ -155,20 +155,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11321-2108@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270131T151000
 DTEND;TZID=Europe/Zurich:20270131T162000
-SUMMARY:SHC Aegerten-Brügg U15 vs SHC Erlinsbach U15
+SUMMARY:SHC Aegerten-Steckholz U15 vs SHC Erlinsbach U15
 LOCATION:Belp\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC Aegerten-Brügg U15\n
- Visiteurs: SHC Erlinsbach U15\nLieu du match: Belp\nDétails: https://www.
- swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11321
+DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC Aegerten-Steckholz U1
+ 5\nVisiteurs: SHC Erlinsbach U15\nLieu du match: Belp\nDétails: https://w
+ ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11321
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11321
 CATEGORIES:Streethockey\,Terrain réduit U15
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -209,21 +209,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11308-2108@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270501T114000
 DTEND;TZID=Europe/Zurich:20270501T125000
-SUMMARY:SHC Aegerten-Brügg U15 vs SHC Erlinsbach U15
+SUMMARY:SHC Aegerten-Steckholz U15 vs SHC Erlinsbach U15
 LOCATION:La Chaux-de-Fonds\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC Aegerten-Brügg U15\n
- Visiteurs: SHC Erlinsbach U15\nLieu du match: La Chaux-de-Fonds\nDétails:
-  https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11
- 308
+DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC Aegerten-Steckholz U1
+ 5\nVisiteurs: SHC Erlinsbach U15\nLieu du match: La Chaux-de-Fonds\nDétai
+ ls: https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr
+ =11308
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11308
 CATEGORIES:Streethockey\,Terrain réduit U15
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

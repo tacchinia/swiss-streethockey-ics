@@ -268,20 +268,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11503-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270228T112000
 DTEND;TZID=Europe/Zurich:20270228T114000
-SUMMARY:SHC Bettlach U9 vs SHC Aegerten-Brügg U9
+SUMMARY:SHC Bettlach U9 vs SHC Aegerten-Steckholz U9
 LOCATION:Aegerten\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bettlach U9\nVisiteurs: SHC 
- Aegerten-Brügg U9\nLieu du match: Aegerten\nDétails: https://www.swiss-s
- treethockey.ch/fr/game-center/game-details/?spielnr=11503
+ Aegerten-Steckholz U9\nLieu du match: Aegerten\nDétails: https://www.swis
+ s-streethockey.ch/fr/game-center/game-details/?spielnr=11503
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11503
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -343,20 +343,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11471-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270320T104000
 DTEND;TZID=Europe/Zurich:20270320T110000
-SUMMARY:SHC Bettlach U9 vs SHC Aegerten-Brügg U9
+SUMMARY:SHC Bettlach U9 vs SHC Aegerten-Steckholz U9
 LOCATION:Sierre\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bettlach U9\nVisiteurs: SHC 
- Aegerten-Brügg U9\nLieu du match: Sierre\nDétails: https://www.swiss-str
- eethockey.ch/fr/game-center/game-details/?spielnr=11471
+ Aegerten-Steckholz U9\nLieu du match: Sierre\nDétails: https://www.swiss-
+ streethockey.ch/fr/game-center/game-details/?spielnr=11471
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11471
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

@@ -138,20 +138,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11382-2111@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20261212T122000
 DTEND;TZID=Europe/Zurich:20261212T133000
-SUMMARY:SHC Aegerten-Brügg U12 vs SHC Martigny U12
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Martigny U12
 LOCATION:Bettlach\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Brügg U12\n
- Visiteurs: SHC Martigny U12\nLieu du match: Bettlach\nDétails: https://ww
- w.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11382
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Martigny U12\nLieu du match: Bettlach\nDétails: https:/
+ /www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11382
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11382
 CATEGORIES:Streethockey\,Terrain réduit U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -246,20 +246,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11401-2111@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270502T115000
 DTEND;TZID=Europe/Zurich:20270502T130000
-SUMMARY:SHC Aegerten-Brügg U12 vs SHC Martigny U12
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Martigny U12
 LOCATION:Erlinsbach\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Brügg U12\n
- Visiteurs: SHC Martigny U12\nLieu du match: Erlinsbach\nDétails: https://
- www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11401
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Martigny U12\nLieu du match: Erlinsbach\nDétails: https
+ ://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11401
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11401
 CATEGORIES:Streethockey\,Terrain réduit U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

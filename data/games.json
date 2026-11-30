@@ -9089,13 +9089,13 @@
    "season": "2026-2027",
    "start": "2026-12-06T12:00:00",
    "home": "SHC Grenchen-Limpachtal U12 GF",
-   "guest": "SHC Aegerten-Brügg U12",
+   "guest": "SHC Aegerten-Steckholz U12",
    "venue": "Wettswil",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11533",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "301-11530": {
    "key": "301-11530",
@@ -9136,14 +9136,14 @@
    "league_name": "Coupe U12",
    "season": "2026-2027",
    "start": "2026-12-06T13:30:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC Bonstetten-Wettswil U12",
    "venue": "Wettswil",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11534",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "301-11537": {
    "key": "301-11537",
@@ -9440,14 +9440,14 @@
    "league_name": "Terrain réduit U12",
    "season": "2026-2027",
    "start": "2026-12-12T12:20:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC Martigny U12",
    "venue": "Bettlach",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11382",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "298-11383": {
    "key": "298-11383",
@@ -9696,14 +9696,14 @@
    "league_name": "Terrain réduit U12",
    "season": "2026-2027",
    "start": "2026-12-12T15:50:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC Valais U12",
    "venue": "Bettlach",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11385",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "294-11187": {
    "key": "294-11187",
@@ -11473,13 +11473,13 @@
    "season": "2026-2027",
    "start": "2027-01-31T12:50:00",
    "home": "SHC Martigny U15",
-   "guest": "SHC Aegerten-Brügg U15",
+   "guest": "SHC Aegerten-Steckholz U15",
    "venue": "Belp",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11319",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "294-11176": {
    "key": "294-11176",
@@ -11712,14 +11712,14 @@
    "league_name": "Terrain réduit U15",
    "season": "2026-2027",
    "start": "2027-01-31T15:10:00",
-   "home": "SHC Aegerten-Brügg U15",
+   "home": "SHC Aegerten-Steckholz U15",
    "guest": "SHC Erlinsbach U15",
    "venue": "Belp",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11321",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "294-11178": {
    "key": "294-11178",
@@ -12993,13 +12993,13 @@
    "season": "2026-2027",
    "start": "2027-02-28T10:40:00",
    "home": "SHC Bulldozers Kernenried-Zauggenried U9 schwarz",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Aegerten",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11501",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11502": {
    "key": "299-11502",
@@ -13057,13 +13057,13 @@
    "season": "2026-2027",
    "start": "2027-02-28T11:20:00",
    "home": "SHC Bettlach U9",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Aegerten",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11503",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11504": {
    "key": "299-11504",
@@ -13152,14 +13152,14 @@
    "league_name": "Région B U9",
    "season": "2026-2027",
    "start": "2027-02-28T12:20:00",
-   "home": "SHC Aegerten-Brügg U9",
+   "home": "SHC Aegerten-Steckholz U9",
    "guest": "SHC Valais U9",
    "venue": "Aegerten",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11506",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11507": {
    "key": "299-11507",
@@ -13217,13 +13217,13 @@
    "season": "2026-2027",
    "start": "2027-02-28T13:00:00",
    "home": "SHC Bulldozers Kernenried-Zauggenried U9 weiss",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Aegerten",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11508",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "295-11118": {
    "key": "295-11118",
@@ -13921,13 +13921,13 @@
    "season": "2026-2027",
    "start": "2027-03-07T11:10:00",
    "home": "SHC La Chaux-de-Fonds U12",
-   "guest": "SHC Aegerten-Brügg U12",
+   "guest": "SHC Aegerten-Steckholz U12",
    "venue": "Martingy",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11387",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "294-11210": {
    "key": "294-11210",
@@ -14048,14 +14048,14 @@
    "league_name": "Terrain réduit U12",
    "season": "2026-2027",
    "start": "2027-03-07T13:30:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC Erlinsbach U12",
    "venue": "Martingy",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11389",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "295-11123": {
    "key": "295-11123",
@@ -14577,13 +14577,13 @@
    "season": "2026-2027",
    "start": "2027-03-20T10:40:00",
    "home": "SHC Bettlach U9",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Sierre",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11471",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11472": {
    "key": "299-11472",
@@ -14641,13 +14641,13 @@
    "season": "2026-2027",
    "start": "2027-03-20T11:20:00",
    "home": "SV Gals U9",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Sierre",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11473",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11313": {
    "key": "297-11313",
@@ -14672,14 +14672,14 @@
    "league_name": "Terrain réduit U15",
    "season": "2026-2027",
    "start": "2027-03-20T11:40:00",
-   "home": "SHC Aegerten-Brügg U15",
+   "home": "SHC Aegerten-Steckholz U15",
    "guest": "SHC Belpa 1107 U15",
    "venue": "Martigny",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11313",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11474": {
    "key": "299-11474",
@@ -14768,14 +14768,14 @@
    "league_name": "Région B U9",
    "season": "2026-2027",
    "start": "2027-03-20T12:20:00",
-   "home": "SHC Aegerten-Brügg U9",
+   "home": "SHC Aegerten-Steckholz U9",
    "guest": "SHC Valais U9",
    "venue": "Sierre",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11476",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11477": {
    "key": "299-11477",
@@ -14865,13 +14865,13 @@
    "season": "2026-2027",
    "start": "2027-03-20T13:00:00",
    "home": "SHC Bulldozers Kernenried-Zauggenried U9 weiss",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Sierre",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11478",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11315": {
    "key": "297-11315",
@@ -14897,13 +14897,13 @@
    "season": "2026-2027",
    "start": "2027-03-20T14:00:00",
    "home": "SHC La Chaux-de-Fonds U15",
-   "guest": "SHC Aegerten-Brügg U15",
+   "guest": "SHC Aegerten-Steckholz U15",
    "venue": "Martigny",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11315",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11316": {
    "key": "297-11316",
@@ -15217,13 +15217,13 @@
    "season": "2026-2027",
    "start": "2027-03-21T12:20:00",
    "home": "SHC Valais U12",
-   "guest": "SHC Aegerten-Brügg U12",
+   "guest": "SHC Aegerten-Steckholz U12",
    "venue": "La Chaux-de-Fonds",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11415",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "294-11134": {
    "key": "294-11134",
@@ -15408,14 +15408,14 @@
    "league_name": "Terrain réduit U12",
    "season": "2026-2027",
    "start": "2027-03-21T14:40:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC La Chaux-de-Fonds U12",
    "venue": "La Chaux-de-Fonds",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11417",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "294-11136": {
    "key": "294-11136",
@@ -16305,13 +16305,13 @@
    "season": "2026-2027",
    "start": "2027-04-25T10:40:00",
    "home": "SHC Bulldozers Kernenried-Zauggenried U9 schwarz",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Kernenried",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11461",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11462": {
    "key": "299-11462",
@@ -16369,13 +16369,13 @@
    "season": "2026-2027",
    "start": "2027-04-25T11:20:00",
    "home": "SV Gals U9",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Kernenried",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11463",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11464": {
    "key": "299-11464",
@@ -16464,14 +16464,14 @@
    "league_name": "Région B U9",
    "season": "2026-2027",
    "start": "2027-04-25T12:20:00",
-   "home": "SHC Aegerten-Brügg U9",
+   "home": "SHC Aegerten-Steckholz U9",
    "guest": "SHC Valais U9",
    "venue": "Kernenried",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11466",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "299-11467": {
    "key": "299-11467",
@@ -16529,13 +16529,13 @@
    "season": "2026-2027",
    "start": "2027-04-25T13:00:00",
    "home": "SHC Bulldozers Kernenried-Zauggenried U9 weiss",
-   "guest": "SHC Aegerten-Brügg U9",
+   "guest": "SHC Aegerten-Steckholz U9",
    "venue": "Kernenried",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11468",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11307": {
    "key": "297-11307",
@@ -16592,14 +16592,14 @@
    "league_name": "Terrain réduit U15",
    "season": "2026-2027",
    "start": "2027-05-01T11:40:00",
-   "home": "SHC Aegerten-Brügg U15",
+   "home": "SHC Aegerten-Steckholz U15",
    "guest": "SHC Erlinsbach U15",
    "venue": "La Chaux-de-Fonds",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11308",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11309": {
    "key": "297-11309",
@@ -16688,14 +16688,14 @@
    "league_name": "Terrain réduit U15",
    "season": "2026-2027",
    "start": "2027-05-01T15:10:00",
-   "home": "SHC Aegerten-Brügg U15",
+   "home": "SHC Aegerten-Steckholz U15",
    "guest": "SHC Martigny U15",
    "venue": "La Chaux-de-Fonds",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11311",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11236": {
    "key": "297-11236",
@@ -16880,14 +16880,14 @@
    "league_name": "Terrain réduit U12",
    "season": "2026-2027",
    "start": "2027-05-02T11:50:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC Martigny U12",
    "venue": "Erlinsbach",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11401",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11239": {
    "key": "297-11239",
@@ -17072,14 +17072,14 @@
    "league_name": "Terrain réduit U12",
    "season": "2026-2027",
    "start": "2027-05-02T15:20:00",
-   "home": "SHC Aegerten-Brügg U12",
+   "home": "SHC Aegerten-Steckholz U12",
    "guest": "SHC Valais U12",
    "venue": "Erlinsbach",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11404",
    "status": "confirmed",
-   "sequence": 0,
+   "sequence": 1,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "last_modified": "2026-11-30T15:22:27Z"
   },
   "297-11242": {
    "key": "297-11242",
@@ -17146,6 +17146,6 @@
    "last_modified": "2026-09-02T08:54:15Z"
   }
  },
- "scraped_at": "2026-11-23T14:49:35Z",
+ "scraped_at": "2026-11-30T15:22:27Z",
  "source": "https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/"
 }

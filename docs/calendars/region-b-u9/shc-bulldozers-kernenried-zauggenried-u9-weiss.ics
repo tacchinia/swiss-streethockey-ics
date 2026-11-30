@@ -242,22 +242,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11508-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270228T130000
 DTEND;TZID=Europe/Zurich:20270228T132000
-SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 weiss vs SHC Aegerten-Brü
- gg U9
+SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 weiss vs SHC Aegerten-Stec
+ kholz U9
 LOCATION:Aegerten\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bulldozers Kernenried-Zaugge
- nried U9 weiss\nVisiteurs: SHC Aegerten-Brügg U9\nLieu du match: Aegerten
- \nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-details/
- ?spielnr=11508
+ nried U9 weiss\nVisiteurs: SHC Aegerten-Steckholz U9\nLieu du match: Aeger
+ ten\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-detai
+ ls/?spielnr=11508
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11508
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -318,22 +318,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11478-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270320T130000
 DTEND;TZID=Europe/Zurich:20270320T132000
-SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 weiss vs SHC Aegerten-Brü
- gg U9
+SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 weiss vs SHC Aegerten-Stec
+ kholz U9
 LOCATION:Sierre\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bulldozers Kernenried-Zaugge
- nried U9 weiss\nVisiteurs: SHC Aegerten-Brügg U9\nLieu du match: Sierre\n
- Détails: https://www.swiss-streethockey.ch/fr/game-center/game-details/?s
- pielnr=11478
+ nried U9 weiss\nVisiteurs: SHC Aegerten-Steckholz U9\nLieu du match: Sierr
+ e\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-details
+ /?spielnr=11478
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11478
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -396,22 +396,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11468-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270425T130000
 DTEND;TZID=Europe/Zurich:20270425T132000
-SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 weiss vs SHC Aegerten-Brü
- gg U9
+SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 weiss vs SHC Aegerten-Stec
+ kholz U9
 LOCATION:Kernenried\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bulldozers Kernenried-Zaugge
- nried U9 weiss\nVisiteurs: SHC Aegerten-Brügg U9\nLieu du match: Kernenri
- ed\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-detail
- s/?spielnr=11468
+ nried U9 weiss\nVisiteurs: SHC Aegerten-Steckholz U9\nLieu du match: Kerne
+ nried\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-det
+ ails/?spielnr=11468
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11468
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR

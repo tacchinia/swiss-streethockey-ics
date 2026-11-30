@@ -173,20 +173,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11385-2111@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20261212T155000
 DTEND;TZID=Europe/Zurich:20261212T170000
-SUMMARY:SHC Aegerten-Brügg U12 vs SHC Valais U12
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Valais U12
 LOCATION:Bettlach\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Brügg U12\n
- Visiteurs: SHC Valais U12\nLieu du match: Bettlach\nDétails: https://www.
- swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11385
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Valais U12\nLieu du match: Bettlach\nDétails: https://w
+ ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11385
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11385
 CATEGORIES:Streethockey\,Terrain réduit U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -227,20 +227,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11415-2111@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270321T122000
 DTEND;TZID=Europe/Zurich:20270321T133000
-SUMMARY:SHC Valais U12 vs SHC Aegerten-Brügg U12
+SUMMARY:SHC Valais U12 vs SHC Aegerten-Steckholz U12
 LOCATION:La Chaux-de-Fonds\, Suisse
 DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Valais U12\nVisiteurs
- : SHC Aegerten-Brügg U12\nLieu du match: La Chaux-de-Fonds\nDétails: htt
- ps://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11415
+ : SHC Aegerten-Steckholz U12\nLieu du match: La Chaux-de-Fonds\nDétails: 
+ https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=114
+ 15
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11415
 CATEGORIES:Streethockey\,Terrain réduit U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -281,20 +282,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11404-2111@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270502T152000
 DTEND;TZID=Europe/Zurich:20270502T163000
-SUMMARY:SHC Aegerten-Brügg U12 vs SHC Valais U12
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Valais U12
 LOCATION:Erlinsbach\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Brügg U12\n
- Visiteurs: SHC Valais U12\nLieu du match: Erlinsbach\nDétails: https://ww
- w.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11404
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Valais U12\nLieu du match: Erlinsbach\nDétails: https:/
+ /www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11404
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11404
 CATEGORIES:Streethockey\,Terrain réduit U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR

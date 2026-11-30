@@ -232,20 +232,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11506-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270228T122000
 DTEND;TZID=Europe/Zurich:20270228T124000
-SUMMARY:SHC Aegerten-Brügg U9 vs SHC Valais U9
+SUMMARY:SHC Aegerten-Steckholz U9 vs SHC Valais U9
 LOCATION:Aegerten\, Suisse
-DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Aegerten-Brügg U9\nVisiteur
- s: SHC Valais U9\nLieu du match: Aegerten\nDétails: https://www.swiss-str
- eethockey.ch/fr/game-center/game-details/?spielnr=11506
+DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Aegerten-Steckholz U9\nVisit
+ eurs: SHC Valais U9\nLieu du match: Aegerten\nDétails: https://www.swiss-
+ streethockey.ch/fr/game-center/game-details/?spielnr=11506
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11506
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -305,20 +305,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11476-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270320T122000
 DTEND;TZID=Europe/Zurich:20270320T124000
-SUMMARY:SHC Aegerten-Brügg U9 vs SHC Valais U9
+SUMMARY:SHC Aegerten-Steckholz U9 vs SHC Valais U9
 LOCATION:Sierre\, Suisse
-DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Aegerten-Brügg U9\nVisiteur
- s: SHC Valais U9\nLieu du match: Sierre\nDétails: https://www.swiss-stree
- thockey.ch/fr/game-center/game-details/?spielnr=11476
+DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Aegerten-Steckholz U9\nVisit
+ eurs: SHC Valais U9\nLieu du match: Sierre\nDétails: https://www.swiss-st
+ reethockey.ch/fr/game-center/game-details/?spielnr=11476
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11476
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -379,20 +379,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11466-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270425T122000
 DTEND;TZID=Europe/Zurich:20270425T124000
-SUMMARY:SHC Aegerten-Brügg U9 vs SHC Valais U9
+SUMMARY:SHC Aegerten-Steckholz U9 vs SHC Valais U9
 LOCATION:Kernenried\, Suisse
-DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Aegerten-Brügg U9\nVisiteur
- s: SHC Valais U9\nLieu du match: Kernenried\nDétails: https://www.swiss-s
- treethockey.ch/fr/game-center/game-details/?spielnr=11466
+DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Aegerten-Steckholz U9\nVisit
+ eurs: SHC Valais U9\nLieu du match: Kernenried\nDétails: https://www.swis
+ s-streethockey.ch/fr/game-center/game-details/?spielnr=11466
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11466
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR

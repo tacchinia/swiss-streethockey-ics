@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//swiss-streethockey-ics//Game center calendars//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SHC Aegerten-Steckholz U12 · Terrain réduit U12
+X-WR-CALDESC:Matchs de SHC Aegerten-Steckholz U12 en Terrain réduit U12 (s
+ ource: https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/)
+ .
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:11382-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20261212T122000
+DTEND;TZID=Europe/Zurich:20261212T133000
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Martigny U12
+LOCATION:Bettlach\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Martigny U12\nLieu du match: Bettlach\nDétails: https:/
+ /www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11382
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11382
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11385-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20261212T155000
+DTEND;TZID=Europe/Zurich:20261212T170000
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Valais U12
+LOCATION:Bettlach\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Valais U12\nLieu du match: Bettlach\nDétails: https://w
+ ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11385
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11385
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11387-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20270307T111000
+DTEND;TZID=Europe/Zurich:20270307T122000
+SUMMARY:SHC La Chaux-de-Fonds U12 vs SHC Aegerten-Steckholz U12
+LOCATION:Martigny\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC La Chaux-de-Fonds U12
+ \nVisiteurs: SHC Aegerten-Steckholz U12\nLieu du match: Martigny\nDétails
+ : https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=1
+ 1387
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11387
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11389-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20270307T133000
+DTEND;TZID=Europe/Zurich:20270307T144000
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Erlinsbach U12
+LOCATION:Martigny\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Erlinsbach U12\nLieu du match: Martigny\nDétails: https
+ ://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11389
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11389
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11415-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20270321T122000
+DTEND;TZID=Europe/Zurich:20270321T133000
+SUMMARY:SHC Valais U12 vs SHC Aegerten-Steckholz U12
+LOCATION:La Chaux-de-Fonds\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Valais U12\nVisiteurs
+ : SHC Aegerten-Steckholz U12\nLieu du match: La Chaux-de-Fonds\nDétails: 
+ https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=114
+ 15
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11415
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11417-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20270321T144000
+DTEND;TZID=Europe/Zurich:20270321T155000
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC La Chaux-de-Fonds U12
+LOCATION:La Chaux-de-Fonds\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC La Chaux-de-Fonds U12\nLieu du match: La Chaux-de-Fonds\
+ nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-details/?
+ spielnr=11417
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11417
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11401-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20270502T115000
+DTEND;TZID=Europe/Zurich:20270502T130000
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Martigny U12
+LOCATION:Erlinsbach\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Martigny U12\nLieu du match: Erlinsbach\nDétails: https
+ ://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11401
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11401
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11404-2111@swiss-streethockey-ics
+DTSTAMP:20261130T152227Z
+DTSTART;TZID=Europe/Zurich:20270502T152000
+DTEND;TZID=Europe/Zurich:20270502T163000
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Valais U12
+LOCATION:Erlinsbach\, Suisse
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Valais U12\nLieu du match: Erlinsbach\nDétails: https:/
+ /www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11404
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11404
+CATEGORIES:Streethockey\,Terrain réduit U12
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

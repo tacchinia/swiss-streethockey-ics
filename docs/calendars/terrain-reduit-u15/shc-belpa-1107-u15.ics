@@ -173,20 +173,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11313-2108@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270320T114000
 DTEND;TZID=Europe/Zurich:20270320T125000
-SUMMARY:SHC Aegerten-Brügg U15 vs SHC Belpa 1107 U15
+SUMMARY:SHC Aegerten-Steckholz U15 vs SHC Belpa 1107 U15
 LOCATION:Martigny\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC Aegerten-Brügg U15\n
- Visiteurs: SHC Belpa 1107 U15\nLieu du match: Martigny\nDétails: https://
- www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11313
+DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC Aegerten-Steckholz U1
+ 5\nVisiteurs: SHC Belpa 1107 U15\nLieu du match: Martigny\nDétails: https
+ ://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11313
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11313
 CATEGORIES:Streethockey\,Terrain réduit U15
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

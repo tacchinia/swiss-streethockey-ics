@@ -282,22 +282,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11501-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270228T104000
 DTEND;TZID=Europe/Zurich:20270228T110000
-SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 schwarz vs SHC Aegerten-Br
- ügg U9
+SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 schwarz vs SHC Aegerten-St
+ eckholz U9
 LOCATION:Aegerten\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bulldozers Kernenried-Zaugge
- nried U9 schwarz\nVisiteurs: SHC Aegerten-Brügg U9\nLieu du match: Aegert
- en\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-detail
- s/?spielnr=11501
+ nried U9 schwarz\nVisiteurs: SHC Aegerten-Steckholz U9\nLieu du match: Aeg
+ erten\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-det
+ ails/?spielnr=11501
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11501
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -360,22 +360,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11461-2112@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270425T104000
 DTEND;TZID=Europe/Zurich:20270425T110000
-SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 schwarz vs SHC Aegerten-Br
- ügg U9
+SUMMARY:SHC Bulldozers Kernenried-Zauggenried U9 schwarz vs SHC Aegerten-St
+ eckholz U9
 LOCATION:Kernenried\, Suisse
 DESCRIPTION:Ligue: Région B U9\nDomicile: SHC Bulldozers Kernenried-Zaugge
- nried U9 schwarz\nVisiteurs: SHC Aegerten-Brügg U9\nLieu du match: Kernen
- ried\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-deta
- ils/?spielnr=11461
+ nried U9 schwarz\nVisiteurs: SHC Aegerten-Steckholz U9\nLieu du match: Ker
+ nenried\nDétails: https://www.swiss-streethockey.ch/fr/game-center/game-d
+ etails/?spielnr=11461
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11461
 CATEGORIES:Streethockey\,Région B U9
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

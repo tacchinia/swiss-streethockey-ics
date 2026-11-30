@@ -192,21 +192,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11315-2108@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270320T140000
 DTEND;TZID=Europe/Zurich:20270320T151000
-SUMMARY:SHC La Chaux-de-Fonds U15 vs SHC Aegerten-Brügg U15
+SUMMARY:SHC La Chaux-de-Fonds U15 vs SHC Aegerten-Steckholz U15
 LOCATION:Martigny\, Suisse
 DESCRIPTION:Ligue: Terrain réduit U15\nDomicile: SHC La Chaux-de-Fonds U15
- \nVisiteurs: SHC Aegerten-Brügg U15\nLieu du match: Martigny\nDétails: h
- ttps://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=1131
- 5
+ \nVisiteurs: SHC Aegerten-Steckholz U15\nLieu du match: Martigny\nDétails
+ : https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=1
+ 1315
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11315
 CATEGORIES:Streethockey\,Terrain réduit U15
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

@@ -174,20 +174,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11389-2111@swiss-streethockey-ics
-DTSTAMP:20260902T085415Z
+DTSTAMP:20261130T152227Z
 DTSTART;TZID=Europe/Zurich:20270307T133000
 DTEND;TZID=Europe/Zurich:20270307T144000
-SUMMARY:SHC Aegerten-Brügg U12 vs SHC Erlinsbach U12
+SUMMARY:SHC Aegerten-Steckholz U12 vs SHC Erlinsbach U12
 LOCATION:Martigny\, Suisse
-DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Brügg U12\n
- Visiteurs: SHC Erlinsbach U12\nLieu du match: Martigny\nDétails: https://
- www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11389
+DESCRIPTION:Ligue: Terrain réduit U12\nDomicile: SHC Aegerten-Steckholz U1
+ 2\nVisiteurs: SHC Erlinsbach U12\nLieu du match: Martigny\nDétails: https
+ ://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11389
 URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
  11389
 CATEGORIES:Streethockey\,Terrain réduit U12
 STATUS:CONFIRMED
-SEQUENCE:0
-LAST-MODIFIED:20260902T085415Z
+SEQUENCE:1
+LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
