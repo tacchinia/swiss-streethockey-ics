@@ -63,4 +63,22 @@ SEQUENCE:0
 LAST-MODIFIED:20260928T105338Z
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:11566-300@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270206T140000
+DTEND;TZID=Europe/Zurich:20270206T160000
+SUMMARY:Horgenberg Hammers 1 vs SHC Bettlach 1
+LOCATION:Horgen\, Suisse
+DESCRIPTION:Ligue: Coupe Suisse\nDomicile: Horgenberg Hammers 1\nVisiteurs:
+  SHC Bettlach 1\nLieu du match: Horgen\nDétails: https://www.swiss-street
+ hockey.ch/fr/game-center/game-details/?spielnr=11566
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11566
+CATEGORIES:Streethockey\,Coupe Suisse
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

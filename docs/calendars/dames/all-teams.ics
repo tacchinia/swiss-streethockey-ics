@@ -581,6 +581,24 @@ LAST-MODIFIED:20260921T095547Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:11102-295@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270213T103000
+DTEND;TZID=Europe/Zurich:20270213T123000
+SUMMARY:SHC Bettlach - Seetal Damen vs SHC La Chaux-de-Fonds Damen
+LOCATION:Bettlach\, Suisse
+DESCRIPTION:Ligue: Dames\nDomicile: SHC Bettlach - Seetal Damen\nVisiteurs:
+  SHC La Chaux-de-Fonds Damen\nLieu du match: Bettlach\nDétails: https://w
+ ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11102
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11102
+CATEGORIES:Streethockey\,Dames
+STATUS:CONFIRMED
+SEQUENCE:2
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:11082-295@swiss-streethockey-ics
 DTSTAMP:20260907T092006Z
 DTSTART;TZID=Europe/Zurich:20270213T140000
@@ -596,24 +614,6 @@ CATEGORIES:Streethockey\,Dames
 STATUS:CONFIRMED
 SEQUENCE:1
 LAST-MODIFIED:20260907T092006Z
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:11102-295@swiss-streethockey-ics
-DTSTAMP:20261123T144935Z
-DTSTART;TZID=Europe/Zurich:20270213T140000
-DTEND;TZID=Europe/Zurich:20270213T160000
-SUMMARY:SHC Bettlach - Seetal Damen vs SHC La Chaux-de-Fonds Damen
-LOCATION:Bettlach\, Suisse
-DESCRIPTION:Ligue: Dames\nDomicile: SHC Bettlach - Seetal Damen\nVisiteurs:
-  SHC La Chaux-de-Fonds Damen\nLieu du match: Bettlach\nDétails: https://w
- ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11102
-URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
- 11102
-CATEGORIES:Streethockey\,Dames
-STATUS:CONFIRMED
-SEQUENCE:1
-LAST-MODIFIED:20261123T144935Z
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

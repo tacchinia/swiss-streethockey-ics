@@ -247,4 +247,113 @@ SEQUENCE:0
 LAST-MODIFIED:20260902T085415Z
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:11558-302@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270116T103000
+DTEND;TZID=Europe/Zurich:20270116T121000
+SUMMARY:SV Gals U15 vs SHC Bonstetten-Wettswil U15
+LOCATION:Gals\, Suisse
+DESCRIPTION:Ligue: Coupe U15\nDomicile: SV Gals U15\nVisiteurs: SHC Bonstet
+ ten-Wettswil U15\nLieu du match: Gals\nDétails: https://www.swiss-streeth
+ ockey.ch/fr/game-center/game-details/?spielnr=11558
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11558
+CATEGORIES:Streethockey\,Coupe U15
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11559-302@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270116T121000
+DTEND;TZID=Europe/Zurich:20270116T135000
+SUMMARY:Oberwil Rebells U15 vs SHC Bonstetten-Wettswil U15
+LOCATION:Gals\, Suisse
+DESCRIPTION:Ligue: Coupe U15\nDomicile: Oberwil Rebells U15\nVisiteurs: SHC
+  Bonstetten-Wettswil U15\nLieu du match: Gals\nDétails: https://www.swiss
+ -streethockey.ch/fr/game-center/game-details/?spielnr=11559
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11559
+CATEGORIES:Streethockey\,Coupe U15
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11560-302@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270116T135000
+DTEND;TZID=Europe/Zurich:20270116T153000
+SUMMARY:SV Gals U15 vs Oberwil Rebells U15
+LOCATION:Gals\, Suisse
+DESCRIPTION:Ligue: Coupe U15\nDomicile: SV Gals U15\nVisiteurs: Oberwil Reb
+ ells U15\nLieu du match: Gals\nDétails: https://www.swiss-streethockey.ch
+ /fr/game-center/game-details/?spielnr=11560
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11560
+CATEGORIES:Streethockey\,Coupe U15
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11561-302@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270117T103000
+DTEND;TZID=Europe/Zurich:20270117T121000
+SUMMARY:SHC Belpa 1107 U15 vs SHC Aegerten-Steckholz U15
+LOCATION:Belp\, Suisse
+DESCRIPTION:Ligue: Coupe U15\nDomicile: SHC Belpa 1107 U15\nVisiteurs: SHC 
+ Aegerten-Steckholz U15\nLieu du match: Belp\nDétails: https://www.swiss-s
+ treethockey.ch/fr/game-center/game-details/?spielnr=11561
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11561
+CATEGORIES:Streethockey\,Coupe U15
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11562-302@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270117T121000
+DTEND;TZID=Europe/Zurich:20270117T135000
+SUMMARY:SHC Aegerten-Steckholz U15 vs SHC Grenchen-Limpachtal U15 GF Grün
+LOCATION:Belp\, Suisse
+DESCRIPTION:Ligue: Coupe U15\nDomicile: SHC Aegerten-Steckholz U15\nVisiteu
+ rs: SHC Grenchen-Limpachtal U15 GF Grün\nLieu du match: Belp\nDétails: h
+ ttps://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=1156
+ 2
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11562
+CATEGORIES:Streethockey\,Coupe U15
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11563-302@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270117T135000
+DTEND;TZID=Europe/Zurich:20270117T153000
+SUMMARY:SHC Belpa 1107 U15 vs SHC Grenchen-Limpachtal U15 GF Grün
+LOCATION:Belp\, Suisse
+DESCRIPTION:Ligue: Coupe U15\nDomicile: SHC Belpa 1107 U15\nVisiteurs: SHC 
+ Grenchen-Limpachtal U15 GF Grün\nLieu du match: Belp\nDétails: https://w
+ ww.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11563
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11563
+CATEGORIES:Streethockey\,Coupe U15
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

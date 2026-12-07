@@ -10073,6 +10073,54 @@
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-11-23T14:49:35Z"
   },
+  "302-11558": {
+   "key": "302-11558",
+   "game_id": "11558",
+   "league_id": "302",
+   "league_name": "Coupe U15",
+   "season": "2026-2027",
+   "start": "2027-01-16T10:30:00",
+   "home": "SV Gals U15",
+   "guest": "SHC Bonstetten-Wettswil U15",
+   "venue": "Gals",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11558",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
+  "302-11559": {
+   "key": "302-11559",
+   "game_id": "11559",
+   "league_id": "302",
+   "league_name": "Coupe U15",
+   "season": "2026-2027",
+   "start": "2027-01-16T12:10:00",
+   "home": "Oberwil Rebells U15",
+   "guest": "SHC Bonstetten-Wettswil U15",
+   "venue": "Gals",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11559",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
+  "302-11560": {
+   "key": "302-11560",
+   "game_id": "11560",
+   "league_id": "302",
+   "league_name": "Coupe U15",
+   "season": "2026-2027",
+   "start": "2027-01-16T13:50:00",
+   "home": "SV Gals U15",
+   "guest": "Oberwil Rebells U15",
+   "venue": "Gals",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11560",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
   "300-11551": {
    "key": "300-11551",
    "game_id": "11551",
@@ -10088,6 +10136,54 @@
    "sequence": 1,
    "first_seen": "2026-09-28T10:53:38Z",
    "last_modified": "2026-11-23T14:49:35Z"
+  },
+  "302-11561": {
+   "key": "302-11561",
+   "game_id": "11561",
+   "league_id": "302",
+   "league_name": "Coupe U15",
+   "season": "2026-2027",
+   "start": "2027-01-17T10:30:00",
+   "home": "SHC Belpa 1107 U15",
+   "guest": "SHC Aegerten-Steckholz U15",
+   "venue": "Belp",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11561",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
+  "302-11562": {
+   "key": "302-11562",
+   "game_id": "11562",
+   "league_id": "302",
+   "league_name": "Coupe U15",
+   "season": "2026-2027",
+   "start": "2027-01-17T12:10:00",
+   "home": "SHC Aegerten-Steckholz U15",
+   "guest": "SHC Grenchen-Limpachtal U15 GF Grün",
+   "venue": "Belp",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11562",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
+  "302-11563": {
+   "key": "302-11563",
+   "game_id": "11563",
+   "league_id": "302",
+   "league_name": "Coupe U15",
+   "season": "2026-2027",
+   "start": "2027-01-17T13:50:00",
+   "home": "SHC Belpa 1107 U15",
+   "guest": "SHC Grenchen-Limpachtal U15 GF Grün",
+   "venue": "Belp",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11563",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
   },
   "296-11055": {
    "key": "296-11055",
@@ -10873,6 +10969,22 @@
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-09-07T09:20:06Z"
   },
+  "296-11067": {
+   "key": "296-11067",
+   "game_id": "11067",
+   "league_id": "296",
+   "league_name": "U18",
+   "season": "2026-2027",
+   "start": "2027-01-30T10:30:00",
+   "home": "Oberwil Rebells U18",
+   "guest": "SHC Martigny U18",
+   "venue": "Zug",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11067",
+   "status": "confirmed",
+   "sequence": 1,
+   "first_seen": "2026-09-02T08:54:15Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
   "294-11181": {
    "key": "294-11181",
    "game_id": "11181",
@@ -11097,21 +11209,21 @@
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-09-02T08:54:15Z"
   },
-  "296-11067": {
-   "key": "296-11067",
-   "game_id": "11067",
-   "league_id": "296",
-   "league_name": "U18",
+  "300-11564": {
+   "key": "300-11564",
+   "game_id": "11564",
+   "league_id": "300",
+   "league_name": "Coupe Suisse",
    "season": "2026-2027",
    "start": "2027-01-30T14:00:00",
-   "home": "Oberwil Rebells U18",
-   "guest": "SHC Martigny U18",
+   "home": "Oberwil Rebells 1",
+   "guest": "SHC Bulldozers Kernenried-Zauggenried 1",
    "venue": "Zug",
-   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11067",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11564",
    "status": "confirmed",
    "sequence": 0,
-   "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
   },
   "294-11184": {
    "key": "294-11184",
@@ -11865,6 +11977,22 @@
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-09-02T08:54:15Z"
   },
+  "300-11566": {
+   "key": "300-11566",
+   "game_id": "11566",
+   "league_id": "300",
+   "league_name": "Coupe Suisse",
+   "season": "2026-2027",
+   "start": "2027-02-06T14:00:00",
+   "home": "Horgenberg Hammers 1",
+   "guest": "SHC Bettlach 1",
+   "venue": "Horgen",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11566",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
+  },
   "291-10987": {
    "key": "291-10987",
    "game_id": "10987",
@@ -11896,6 +12024,22 @@
    "sequence": 0,
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-09-02T08:54:15Z"
+  },
+  "300-11565": {
+   "key": "300-11565",
+   "game_id": "11565",
+   "league_id": "300",
+   "league_name": "Coupe Suisse",
+   "season": "2026-2027",
+   "start": "2027-02-07T14:00:00",
+   "home": "SV Gals 1",
+   "guest": "SHC La Chaux-de-Fonds 1",
+   "venue": "Gals",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11565",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
   },
   "292-10872": {
    "key": "292-10872",
@@ -11951,15 +12095,15 @@
    "league_id": "295",
    "league_name": "Dames",
    "season": "2026-2027",
-   "start": "2027-02-13T14:00:00",
+   "start": "2027-02-13T10:30:00",
    "home": "SHC Bettlach - Seetal Damen",
    "guest": "SHC La Chaux-de-Fonds Damen",
    "venue": "Bettlach",
    "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11102",
    "status": "confirmed",
-   "sequence": 1,
+   "sequence": 2,
    "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-11-23T14:49:35Z"
+   "last_modified": "2026-12-07T15:13:58Z"
   },
   "295-11082": {
    "key": "295-11082",
@@ -12008,6 +12152,22 @@
    "sequence": 0,
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-09-02T08:54:15Z"
+  },
+  "300-11567": {
+   "key": "300-11567",
+   "game_id": "11567",
+   "league_id": "300",
+   "league_name": "Coupe Suisse",
+   "season": "2026-2027",
+   "start": "2027-02-13T14:00:00",
+   "home": "SHC Bettlach 2",
+   "guest": "Sieger Spiel SLI vs BLP 16.1.27",
+   "venue": "Bettlach",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11567",
+   "status": "confirmed",
+   "sequence": 0,
+   "first_seen": "2026-12-07T15:13:58Z",
+   "last_modified": "2026-12-07T15:13:58Z"
   },
   "295-11114": {
    "key": "295-11114",
@@ -17146,6 +17306,6 @@
    "last_modified": "2026-09-02T08:54:15Z"
   }
  },
- "scraped_at": "2026-11-30T15:22:27Z",
+ "scraped_at": "2026-12-07T15:13:58Z",
  "source": "https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/"
 }

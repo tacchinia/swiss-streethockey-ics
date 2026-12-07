@@ -64,4 +64,22 @@ SEQUENCE:1
 LAST-MODIFIED:20261005T112737Z
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:11565-300@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270207T140000
+DTEND;TZID=Europe/Zurich:20270207T160000
+SUMMARY:SV Gals 1 vs SHC La Chaux-de-Fonds 1
+LOCATION:Gals\, Suisse
+DESCRIPTION:Ligue: Coupe Suisse\nDomicile: SV Gals 1\nVisiteurs: SHC La Cha
+ ux-de-Fonds 1\nLieu du match: Gals\nDétails: https://www.swiss-streethock
+ ey.ch/fr/game-center/game-details/?spielnr=11565
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11565
+CATEGORIES:Streethockey\,Coupe Suisse
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

@@ -45,4 +45,22 @@ SEQUENCE:0
 LAST-MODIFIED:20260928T105338Z
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:11567-300@swiss-streethockey-ics
+DTSTAMP:20261207T151358Z
+DTSTART;TZID=Europe/Zurich:20270213T140000
+DTEND;TZID=Europe/Zurich:20270213T160000
+SUMMARY:SHC Bettlach 2 vs Sieger Spiel SLI vs BLP 16.1.27
+LOCATION:Bettlach\, Suisse
+DESCRIPTION:Ligue: Coupe Suisse\nDomicile: SHC Bettlach 2\nVisiteurs: Siege
+ r Spiel SLI vs BLP 16.1.27\nLieu du match: Bettlach\nDétails: https://www
+ .swiss-streethockey.ch/fr/game-center/game-details/?spielnr=11567
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11567
+CATEGORIES:Streethockey\,Coupe Suisse
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261207T151358Z
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
