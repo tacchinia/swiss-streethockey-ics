@@ -63,4 +63,40 @@ SEQUENCE:0
 LAST-MODIFIED:20260902T085415Z
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:11569-301@swiss-streethockey-ics
+DTSTAMP:20261214T204748Z
+DTSTART;TZID=Europe/Zurich:20270123T121000
+DTEND;TZID=Europe/Zurich:20270123T135000
+SUMMARY:SV Gals U12 vs Oberwil Rebells U12
+LOCATION:Erlinsbach\, Suisse
+DESCRIPTION:Ligue: Coupe U12\nDomicile: SV Gals U12\nVisiteurs: Oberwil Reb
+ ells U12\nLieu du match: Erlinsbach\nDétails: https://www.swiss-streethoc
+ key.ch/fr/game-center/game-details/?spielnr=11569
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11569
+CATEGORIES:Streethockey\,Coupe U12
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261214T204748Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11570-301@swiss-streethockey-ics
+DTSTAMP:20261214T204748Z
+DTSTART;TZID=Europe/Zurich:20270123T135000
+DTEND;TZID=Europe/Zurich:20270123T153000
+SUMMARY:SV Gals U12 vs SHC Erlinsbach U12
+LOCATION:Erlinsbach\, Suisse
+DESCRIPTION:Ligue: Coupe U12\nDomicile: SV Gals U12\nVisiteurs: SHC Erlinsb
+ ach U12\nLieu du match: Erlinsbach\nDétails: https://www.swiss-streethock
+ ey.ch/fr/game-center/game-details/?spielnr=11570
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11570
+CATEGORIES:Streethockey\,Coupe U12
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261214T204748Z
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

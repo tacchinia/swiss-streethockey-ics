@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-07T15:13:58Z",
+ "scraped_at": "2026-12-14T20:47:48Z",
  "source": "https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/",
  "timezone": "Europe/Zurich",
  "seasons": [
   "2026-2027"
  ],
  "season": "2026-2027",
- "total_games": 1077,
+ "total_games": 1083,
  "leagues": [
   {
    "id": "291",
@@ -29,32 +29,32 @@
      "slug": "shc-bulldozers-kernenried-zauggenried-2",
      "path": "calendars/challenge-league/shc-bulldozers-kernenried-zauggenried-2.ics",
      "games": 12,
-     "upcoming": 4,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 3,
+     "next": "2027-01-24T14:00:00"
     },
     {
      "name": "SHC Erlinsbach 1",
      "slug": "shc-erlinsbach-1",
      "path": "calendars/challenge-league/shc-erlinsbach-1.ics",
      "games": 12,
-     "upcoming": 6,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 4,
+     "next": "2027-01-31T14:00:00"
     },
     {
      "name": "SHC Grenchen-Limpachtal 2",
      "slug": "shc-grenchen-limpachtal-2",
      "path": "calendars/challenge-league/shc-grenchen-limpachtal-2.ics",
      "games": 12,
-     "upcoming": 6,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 5,
+     "next": "2027-01-24T14:00:00"
     },
     {
      "name": "SHC Martigny 1",
      "slug": "shc-martigny-1",
      "path": "calendars/challenge-league/shc-martigny-1.ics",
      "games": 12,
-     "upcoming": 6,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 4,
+     "next": "2027-01-24T14:00:00"
     }
    ],
    "path": "calendars/challenge-league/all-teams.ics"
@@ -120,8 +120,8 @@
      "slug": "shc-grenchen-limpachtal-1",
      "path": "calendars/national-league/shc-grenchen-limpachtal-1.ics",
      "games": 18,
-     "upcoming": 7,
-     "next": "2026-12-11T20:00:00"
+     "upcoming": 5,
+     "next": "2027-01-23T14:00:00"
     },
     {
      "name": "SHC La Chaux-de-Fonds 1",
@@ -144,8 +144,8 @@
      "slug": "sv-gals-1",
      "path": "calendars/national-league/sv-gals-1.ics",
      "games": 18,
-     "upcoming": 5,
-     "next": "2026-12-11T20:00:00"
+     "upcoming": 3,
+     "next": "2027-02-14T14:00:00"
     }
    ],
    "path": "calendars/national-league/all-teams.ics"
@@ -187,24 +187,24 @@
      "slug": "shc-berner-oberland-1",
      "path": "calendars/classic-league-2/shc-berner-oberland-1.ics",
      "games": 14,
-     "upcoming": 4,
-     "next": "2026-12-13T14:40:00"
+     "upcoming": 2,
+     "next": "2027-02-20T13:30:00"
     },
     {
      "name": "SHC Bettlach 2",
      "slug": "shc-bettlach-2",
      "path": "calendars/classic-league-2/shc-bettlach-2.ics",
      "games": 14,
-     "upcoming": 8,
-     "next": "2026-12-13T11:10:00"
+     "upcoming": 6,
+     "next": "2027-01-30T10:00:00"
     },
     {
      "name": "SHC Bonstetten-Wettswil 2",
      "slug": "shc-bonstetten-wettswil-2",
      "path": "calendars/classic-league-2/shc-bonstetten-wettswil-2.ics",
      "games": 14,
-     "upcoming": 4,
-     "next": "2026-12-13T10:00:00"
+     "upcoming": 2,
+     "next": "2027-02-20T11:10:00"
     },
     {
      "name": "SHC Diabla 1",
@@ -227,8 +227,8 @@
      "slug": "shc-grenchen-limpachtal-3",
      "path": "calendars/classic-league-2/shc-grenchen-limpachtal-3.ics",
      "games": 14,
-     "upcoming": 9,
-     "next": "2026-12-13T12:20:00"
+     "upcoming": 7,
+     "next": "2027-01-30T14:40:00"
     },
     {
      "name": "SHC La Chaux-de-Fonds 2",
@@ -243,8 +243,8 @@
      "slug": "shc-langenthal-devils-1",
      "path": "calendars/classic-league-2/shc-langenthal-devils-1.ics",
      "games": 14,
-     "upcoming": 7,
-     "next": "2026-12-13T10:00:00"
+     "upcoming": 4,
+     "next": "2027-01-30T12:20:00"
     },
     {
      "name": "SHC Martigny 2",
@@ -275,8 +275,8 @@
      "slug": "shc-steckholz",
      "path": "calendars/classic-league-2/shc-steckholz.ics",
      "games": 14,
-     "upcoming": 10,
-     "next": "2026-12-13T11:10:00"
+     "upcoming": 7,
+     "next": "2027-01-30T11:10:00"
     },
     {
      "name": "Sierre Lions 2",
@@ -295,7 +295,7 @@
    "slug": "coupe-u12",
    "order": 3,
    "source": "https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/?league=301",
-   "games": 9,
+   "games": 15,
    "teams": [
     {
      "name": "Horgenberg Hammers U12",
@@ -309,17 +309,17 @@
      "name": "Oberwil Rebells U12",
      "slug": "oberwil-rebells-u12",
      "path": "calendars/coupe-u12/oberwil-rebells-u12.ics",
-     "games": 2,
-     "upcoming": 0,
-     "next": null
+     "games": 4,
+     "upcoming": 2,
+     "next": "2027-01-23T10:30:00"
     },
     {
      "name": "SHC Aegerten-Steckholz U12",
      "slug": "shc-aegerten-steckholz-u12",
      "path": "calendars/coupe-u12/shc-aegerten-steckholz-u12.ics",
-     "games": 2,
-     "upcoming": 0,
-     "next": null
+     "games": 4,
+     "upcoming": 2,
+     "next": "2027-01-23T12:10:00"
     },
     {
      "name": "SHC Bonstetten-Wettswil U12",
@@ -333,25 +333,25 @@
      "name": "SHC Bulldozers Kernenried-Zauggenried U12",
      "slug": "shc-bulldozers-kernenried-zauggenried-u12",
      "path": "calendars/coupe-u12/shc-bulldozers-kernenried-zauggenried-u12.ics",
-     "games": 2,
-     "upcoming": 0,
-     "next": null
+     "games": 4,
+     "upcoming": 2,
+     "next": "2027-01-23T10:30:00"
     },
     {
      "name": "SHC Erlinsbach U12",
      "slug": "shc-erlinsbach-u12",
      "path": "calendars/coupe-u12/shc-erlinsbach-u12.ics",
-     "games": 2,
-     "upcoming": 0,
-     "next": null
+     "games": 4,
+     "upcoming": 2,
+     "next": "2027-01-23T10:30:00"
     },
     {
      "name": "SHC Grenchen-Limpachtal U12 GF",
      "slug": "shc-grenchen-limpachtal-u12-gf",
      "path": "calendars/coupe-u12/shc-grenchen-limpachtal-u12-gf.ics",
-     "games": 2,
-     "upcoming": 0,
-     "next": null
+     "games": 4,
+     "upcoming": 2,
+     "next": "2027-01-23T10:30:00"
     },
     {
      "name": "SHC La Chaux-de-Fonds U12",
@@ -365,9 +365,9 @@
      "name": "SV Gals U12",
      "slug": "sv-gals-u12",
      "path": "calendars/coupe-u12/sv-gals-u12.ics",
-     "games": 2,
-     "upcoming": 0,
-     "next": null
+     "games": 4,
+     "upcoming": 2,
+     "next": "2027-01-23T12:10:00"
     }
    ],
    "path": "calendars/coupe-u12/all-teams.ics"
@@ -508,8 +508,8 @@
      "slug": "shc-belpa-1107-damen",
      "path": "calendars/dames/shc-belpa-1107-damen.ics",
      "games": 12,
-     "upcoming": 5,
-     "next": "2026-12-13T10:30:00"
+     "upcoming": 4,
+     "next": "2027-01-31T14:00:00"
     },
     {
      "name": "SHC Bettlach - Seetal Damen",
@@ -524,8 +524,8 @@
      "slug": "shc-bulldozers-kernenried-zauggenried-damen",
      "path": "calendars/dames/shc-bulldozers-kernenried-zauggenried-damen.ics",
      "games": 12,
-     "upcoming": 6,
-     "next": "2026-12-13T10:30:00"
+     "upcoming": 5,
+     "next": "2026-12-19T14:00:00"
     },
     {
      "name": "SHC Grenchen-Limpachtal Damen",
@@ -794,24 +794,24 @@
      "slug": "horgenberg-hammers-u18",
      "path": "calendars/u18/horgenberg-hammers-u18.ics",
      "games": 18,
-     "upcoming": 9,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 7,
+     "next": "2027-01-17T14:00:00"
     },
     {
      "name": "Oberwil Rebells U18",
      "slug": "oberwil-rebells-u18",
      "path": "calendars/u18/oberwil-rebells-u18.ics",
      "games": 18,
-     "upcoming": 8,
-     "next": "2026-12-13T14:00:00"
+     "upcoming": 7,
+     "next": "2027-01-17T14:00:00"
     },
     {
      "name": "SHC Belpa 1107 U18",
      "slug": "shc-belpa-1107-u18",
      "path": "calendars/u18/shc-belpa-1107-u18.ics",
      "games": 18,
-     "upcoming": 7,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 5,
+     "next": "2027-01-16T10:30:00"
     },
     {
      "name": "SHC Bettlach U18",
@@ -826,48 +826,48 @@
      "slug": "shc-bonstetten-wettswil-u18",
      "path": "calendars/u18/shc-bonstetten-wettswil-u18.ics",
      "games": 18,
-     "upcoming": 8,
-     "next": "2026-12-12T10:30:00"
+     "upcoming": 6,
+     "next": "2027-01-17T14:00:00"
     },
     {
      "name": "SHC Bulldozers Kernenried-Zauggenried U18",
      "slug": "shc-bulldozers-kernenried-zauggenried-u18",
      "path": "calendars/u18/shc-bulldozers-kernenried-zauggenried-u18.ics",
      "games": 18,
-     "upcoming": 7,
-     "next": "2026-12-13T10:30:00"
+     "upcoming": 6,
+     "next": "2027-01-17T14:00:00"
     },
     {
      "name": "SHC Grenchen-Limpachtal U18",
      "slug": "shc-grenchen-limpachtal-u18",
      "path": "calendars/u18/shc-grenchen-limpachtal-u18.ics",
      "games": 18,
-     "upcoming": 6,
-     "next": "2026-12-13T10:30:00"
+     "upcoming": 5,
+     "next": "2027-01-24T10:30:00"
     },
     {
      "name": "SHC La Chaux-de-Fonds U18",
      "slug": "shc-la-chaux-de-fonds-u18",
      "path": "calendars/u18/shc-la-chaux-de-fonds-u18.ics",
      "games": 18,
-     "upcoming": 8,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 7,
+     "next": "2027-01-23T14:00:00"
     },
     {
      "name": "SHC Martigny U18",
      "slug": "shc-martigny-u18",
      "path": "calendars/u18/shc-martigny-u18.ics",
      "games": 18,
-     "upcoming": 7,
-     "next": "2026-12-12T10:30:00"
+     "upcoming": 5,
+     "next": "2027-01-17T14:00:00"
     },
     {
      "name": "Sierre Lions U18",
      "slug": "sierre-lions-u18",
      "path": "calendars/u18/sierre-lions-u18.ics",
      "games": 18,
-     "upcoming": 7,
-     "next": "2026-12-12T14:00:00"
+     "upcoming": 5,
+     "next": "2027-01-16T10:30:00"
     }
    ],
    "path": "calendars/u18/all-teams.ics"
@@ -1019,48 +1019,48 @@
      "slug": "horgenberg-hammers-u12",
      "path": "calendars/grand-terrain-u12/horgenberg-hammers-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T12:20:00"
+     "upcoming": 6,
+     "next": "2027-01-30T12:20:00"
     },
     {
      "name": "Oberwil Rebells U12",
      "slug": "oberwil-rebells-u12",
      "path": "calendars/grand-terrain-u12/oberwil-rebells-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T11:10:00"
+     "upcoming": 6,
+     "next": "2027-01-30T12:20:00"
     },
     {
      "name": "SHC Bonstetten-Wettswil U12",
      "slug": "shc-bonstetten-wettswil-u12",
      "path": "calendars/grand-terrain-u12/shc-bonstetten-wettswil-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T12:20:00"
+     "upcoming": 6,
+     "next": "2027-01-30T11:10:00"
     },
     {
      "name": "SHC Bulldozers Kernenried-Zauggenried U12",
      "slug": "shc-bulldozers-kernenried-zauggenried-u12",
      "path": "calendars/grand-terrain-u12/shc-bulldozers-kernenried-zauggenried-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T10:00:00"
+     "upcoming": 6,
+     "next": "2027-01-30T10:00:00"
     },
     {
      "name": "SHC Grenchen-Limpachtal U12 GF",
      "slug": "shc-grenchen-limpachtal-u12-gf",
      "path": "calendars/grand-terrain-u12/shc-grenchen-limpachtal-u12-gf.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T11:10:00"
+     "upcoming": 6,
+     "next": "2027-01-30T10:00:00"
     },
     {
      "name": "SV Gals U12",
      "slug": "sv-gals-u12",
      "path": "calendars/grand-terrain-u12/sv-gals-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T10:00:00"
+     "upcoming": 6,
+     "next": "2027-01-30T11:10:00"
     }
    ],
    "path": "calendars/grand-terrain-u12/all-teams.ics"
@@ -1086,48 +1086,48 @@
      "slug": "shc-aegerten-steckholz-u12",
      "path": "calendars/terrain-reduit-u12/shc-aegerten-steckholz-u12.ics",
      "games": 8,
-     "upcoming": 8,
-     "next": "2026-12-12T12:20:00"
+     "upcoming": 6,
+     "next": "2027-03-07T11:10:00"
     },
     {
      "name": "SHC Bettlach U12",
      "slug": "shc-bettlach-u12",
      "path": "calendars/terrain-reduit-u12/shc-bettlach-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T10:00:00"
+     "upcoming": 6,
+     "next": "2027-03-07T12:20:00"
     },
     {
      "name": "SHC Erlinsbach U12",
      "slug": "shc-erlinsbach-u12",
      "path": "calendars/terrain-reduit-u12/shc-erlinsbach-u12.ics",
      "games": 15,
-     "upcoming": 9,
-     "next": "2026-12-12T10:00:00"
+     "upcoming": 7,
+     "next": "2027-03-07T13:30:00"
     },
     {
      "name": "SHC La Chaux-de-Fonds U12",
      "slug": "shc-la-chaux-de-fonds-u12",
      "path": "calendars/terrain-reduit-u12/shc-la-chaux-de-fonds-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T11:10:00"
+     "upcoming": 6,
+     "next": "2027-03-07T11:10:00"
     },
     {
      "name": "SHC Martigny U12",
      "slug": "shc-martigny-u12",
      "path": "calendars/terrain-reduit-u12/shc-martigny-u12.ics",
      "games": 15,
-     "upcoming": 9,
-     "next": "2026-12-12T12:20:00"
+     "upcoming": 7,
+     "next": "2027-03-07T10:00:00"
     },
     {
      "name": "SHC Valais U12",
      "slug": "shc-valais-u12",
      "path": "calendars/terrain-reduit-u12/shc-valais-u12.ics",
      "games": 15,
-     "upcoming": 8,
-     "next": "2026-12-12T11:10:00"
+     "upcoming": 6,
+     "next": "2027-03-07T10:00:00"
     }
    ],
    "path": "calendars/terrain-reduit-u12/all-teams.ics"

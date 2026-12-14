@@ -63,4 +63,43 @@ SEQUENCE:1
 LAST-MODIFIED:20261130T152227Z
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:11572-301@swiss-streethockey-ics
+DTSTAMP:20261214T204748Z
+DTSTART;TZID=Europe/Zurich:20270123T121000
+DTEND;TZID=Europe/Zurich:20270123T135000
+SUMMARY:SHC Grenchen-Limpachtal U12 GF vs SHC Aegerten-Steckholz U12
+LOCATION:Kernenried\, Suisse
+DESCRIPTION:Ligue: Coupe U12\nDomicile: SHC Grenchen-Limpachtal U12 GF\nVis
+ iteurs: SHC Aegerten-Steckholz U12\nLieu du match: Kernenried\nDétails: h
+ ttps://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=1157
+ 2
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11572
+CATEGORIES:Streethockey\,Coupe U12
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261214T204748Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:11573-301@swiss-streethockey-ics
+DTSTAMP:20261214T204748Z
+DTSTART;TZID=Europe/Zurich:20270123T135000
+DTEND;TZID=Europe/Zurich:20270123T153000
+SUMMARY:SHC Bulldozers Kernenried-Zauggenried U12 vs SHC Aegerten-Steckholz
+  U12
+LOCATION:Kernenried\, Suisse
+DESCRIPTION:Ligue: Coupe U12\nDomicile: SHC Bulldozers Kernenried-Zauggenri
+ ed U12\nVisiteurs: SHC Aegerten-Steckholz U12\nLieu du match: Kernenried\n
+ Détails: https://www.swiss-streethockey.ch/fr/game-center/game-details/?s
+ pielnr=11573
+URL:https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=
+ 11573
+CATEGORIES:Streethockey\,Coupe U12
+STATUS:CONFIRMED
+SEQUENCE:0
+LAST-MODIFIED:20261214T204748Z
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
