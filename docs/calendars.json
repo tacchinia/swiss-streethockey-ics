@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-14T20:47:48Z",
+ "scraped_at": "2026-12-21T11:45:46Z",
  "source": "https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/",
  "timezone": "Europe/Zurich",
  "seasons": [
@@ -524,8 +524,8 @@
      "slug": "shc-bulldozers-kernenried-zauggenried-damen",
      "path": "calendars/dames/shc-bulldozers-kernenried-zauggenried-damen.ics",
      "games": 12,
-     "upcoming": 5,
-     "next": "2026-12-19T14:00:00"
+     "upcoming": 4,
+     "next": "2027-01-31T10:30:00"
     },
     {
      "name": "SHC Grenchen-Limpachtal Damen",
@@ -548,8 +548,8 @@
      "slug": "shc-valais-femmes",
      "path": "calendars/dames/shc-valais-femmes.ics",
      "games": 12,
-     "upcoming": 4,
-     "next": "2026-12-19T14:00:00"
+     "upcoming": 3,
+     "next": "2027-01-31T14:00:00"
     }
    ],
    "path": "calendars/dames/all-teams.ics"

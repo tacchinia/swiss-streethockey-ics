@@ -12233,22 +12233,6 @@
    "first_seen": "2026-09-02T08:54:15Z",
    "last_modified": "2026-09-02T08:54:15Z"
   },
-  "292-10949": {
-   "key": "292-10949",
-   "game_id": "10949",
-   "league_id": "292",
-   "league_name": "National League",
-   "season": "2026-2027",
-   "start": "2027-02-13T14:00:00",
-   "home": "SHC Bonstetten-Wettswil 1",
-   "guest": "SHC La Chaux-de-Fonds 1",
-   "venue": "Wettswil",
-   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=10949",
-   "status": "confirmed",
-   "sequence": 0,
-   "first_seen": "2026-09-02T08:54:15Z",
-   "last_modified": "2026-09-02T08:54:15Z"
-  },
   "300-11567": {
    "key": "300-11567",
    "game_id": "11567",
@@ -12264,6 +12248,22 @@
    "sequence": 0,
    "first_seen": "2026-12-07T15:13:58Z",
    "last_modified": "2026-12-07T15:13:58Z"
+  },
+  "292-10949": {
+   "key": "292-10949",
+   "game_id": "10949",
+   "league_id": "292",
+   "league_name": "National League",
+   "season": "2026-2027",
+   "start": "2027-02-13T18:00:00",
+   "home": "SHC Bonstetten-Wettswil 1",
+   "guest": "SHC La Chaux-de-Fonds 1",
+   "venue": "Wettswil",
+   "url": "https://www.swiss-streethockey.ch/fr/game-center/game-details/?spielnr=10949",
+   "status": "confirmed",
+   "sequence": 1,
+   "first_seen": "2026-09-02T08:54:15Z",
+   "last_modified": "2026-12-21T11:45:46Z"
   },
   "295-11114": {
    "key": "295-11114",
@@ -17402,6 +17402,6 @@
    "last_modified": "2026-09-02T08:54:15Z"
   }
  },
- "scraped_at": "2026-12-14T20:47:48Z",
+ "scraped_at": "2026-12-21T11:45:46Z",
  "source": "https://www.swiss-streethockey.ch/fr/game-center/prochains-matchs/"
 }
